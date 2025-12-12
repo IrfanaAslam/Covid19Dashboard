@@ -1,0 +1,11 @@
+streamlit
+pandas
+plotly
+prophet
+vaderSentiment
+python-dotenv
+streamlit-authenticator
+requests
+weasyprint
+numpy
+feedparser
