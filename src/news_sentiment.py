@@ -1,5 +1,3 @@
-# Fetch and analyze news sentiment
-
 import feedparser
 import pandas as pd
 from vaderSentiment.vaderSentiment import SentimentIntensityAnalyzer
@@ -27,19 +25,16 @@ def fetch_rss_news():
     for feed_url in RSS_FEEDS:
         parsed = feedparser.parse(feed_url)
 
-        for entry in parsed.entries[:10]:  # Limit per source
+        for entry in parsed.entries[:10]:
             title = clean_text(entry.get("title", ""))
             desc  = clean_text(entry.get("summary", ""))
             link  = entry.get("link", "")
-
-            published = entry.get("published", None)
             try:
                 pub_date = datetime(*entry.published_parsed[:6])
             except:
                 pub_date = None
 
             full_text = f"{title}. {desc}"
-
             sentiment = analyzer.polarity_scores(full_text)
             label = (
                 "Positive" if sentiment["compound"] > 0.1 else

@@ -3,9 +3,8 @@ pandas
 plotly
 prophet
 vaderSentiment
+feedparser
 python-dotenv
 streamlit-authenticator
-requests
-weasyprint
 numpy
-feedparser
+weasyprint

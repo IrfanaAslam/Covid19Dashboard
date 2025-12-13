@@ -1,6 +1,6 @@
 # Vaccination data loader and forecast
 import pandas as pd
-from .forecast import forecast_country
+from forecast import forecast_country
 
 def load_vaccination_data(path):
     df = pd.read_csv(path)
