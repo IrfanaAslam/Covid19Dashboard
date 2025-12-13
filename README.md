@@ -1,6 +1,6 @@
 # 🌍 COVID-19 Global Analytics Dashboard
 
-![COVID Dashboard Banner](https://via.placeholder.com/1200x300.png?text=COVID-19+Dashboard)
+![COVID Dashboard Banner](https://covid19dashboard-jav6fm3bsbtbvbsuyu6s2h.streamlit.app/)
 
 **Portfolio-ready COVID-19 Dashboard built with Python & Streamlit.**
 Real-time analytics, AI-powered forecasting, and news sentiment analysis, all in a sleek, interactive interface.
@@ -24,15 +24,15 @@ Real-time analytics, AI-powered forecasting, and news sentiment analysis, all in
 
 ### Main Dashboard
 
-![Dashboard Screenshot](https://via.placeholder.com/800x400.png?text=Dashboard+Screenshot)
+![Dashboard Screenshot](https://covid19dashboard-jav6fm3bsbtbvbsuyu6s2h.streamlit.app/)
 
 ### Forecasting Section
 
-![Forecasting Screenshot](https://via.placeholder.com/800x400.png?text=Forecasting+Section)
+![Forecasting Screenshot](https://covid19dashboard-jav6fm3bsbtbvbsuyu6s2h.streamlit.app/)
 
 ### News Sentiment
 
-![News Sentiment Screenshot](https://via.placeholder.com/800x400.png?text=News+Sentiment)
+![News Sentiment Screenshot](https://covid19dashboard-jav6fm3bsbtbvbsuyu6s2h.streamlit.app/)
 
 *(Replace placeholder images with your actual screenshots or GIFs.)*
 
@@ -76,7 +76,7 @@ streamlit run app_streamlit.py
 ## 🌐 Live Demo
 
 * *(Optional: Add link if deployed on Streamlit Cloud or Heroku)*
-  [View Live Dashboard](#)
+  [View Live Dashboard](https://covid19dashboard-jav6fm3bsbtbvbsuyu6s2h.streamlit.app/)
 
 ---
 
@@ -140,7 +140,7 @@ Passionate about **data visualization, machine learning, and portfolio-ready pro
 
 * [GitHub](https://github.com/IrfanaAslam)
 * [LinkedIn](https://www.linkedin.com/in/irfana-aslam/)
-* [Portfolio](#)
+* [Portfolio](https://covid19dashboard-jav6fm3bsbtbvbsuyu6s2h.streamlit.app/)
 
 ---
 
