@@ -1,6 +1,6 @@
 # 🌍 COVID-19 Global Analytics Dashboard
 
-![COVID Dashboard Banner](https://covid19dashboard-jav6fm3bsbtbvbsuyu6s2h.streamlit.app/)
+[View Live Dashboard](https://covid19dashboard-jav6fm3bsbtbvbsuyu6s2h.streamlit.app/)
 
 **Portfolio-ready COVID-19 Dashboard built with Python & Streamlit.**
 Real-time analytics, AI-powered forecasting, and news sentiment analysis, all in a sleek, interactive interface.
@@ -24,15 +24,15 @@ Real-time analytics, AI-powered forecasting, and news sentiment analysis, all in
 
 ### Main Dashboard
 
-![Dashboard Screenshot](https://covid19dashboard-jav6fm3bsbtbvbsuyu6s2h.streamlit.app/)
+[View Live Dashboard](https://covid19dashboard-jav6fm3bsbtbvbsuyu6s2h.streamlit.app/)
 
 ### Forecasting Section
 
-![Forecasting Screenshot](https://covid19dashboard-jav6fm3bsbtbvbsuyu6s2h.streamlit.app/)
+[View Live Dashboard](https://covid19dashboard-jav6fm3bsbtbvbsuyu6s2h.streamlit.app/)
 
 ### News Sentiment
 
-![News Sentiment Screenshot](https://covid19dashboard-jav6fm3bsbtbvbsuyu6s2h.streamlit.app/)
+[View Live Dashboard](https://covid19dashboard-jav6fm3bsbtbvbsuyu6s2h.streamlit.app/)
 
 *(Replace placeholder images with your actual screenshots or GIFs.)*
 
